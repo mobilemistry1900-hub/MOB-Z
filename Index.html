@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MOB-Z Advanced Mobile Repairing and Training Institute, Badambadi, Cuttack.">
+<meta name="theme-color" content="#071326">
+<title>MOB-Z | Advanced Mobile Repairing & Training</title>
+<style>
+:root{--bg:#06101f;--panel:#0d1d33;--panel2:#102642;--blue:#16baff;--cyan:#00e5ff;--yellow:#ffd52a;--text:#f4f8ff;--muted:#b8c9dc;--green:#12c94a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.topbar{background:#030914;border-bottom:1px solid #163a5b;padding:9px 5%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:#dcecff}
+.topbar span{margin-right:16px}
+header{position:sticky;top:0;z-index:20;background:rgba(4,14,29,.96);backdrop-filter:blur(12px);border-bottom:1px solid #174c76;padding:13px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-size:30px;font-weight:900;letter-spacing:2px;color:var(--blue);line-height:1}
+.brand small{display:block;font-size:10px;letter-spacing:.5px;color:#e7f4ff;font-weight:600}
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav a{font-size:13px;font-weight:700;color:#e7f1ff}
+nav a:hover{color:var(--cyan)}
+.navcta,.btn{display:inline-block;background:linear-gradient(100deg,#087ce8,#00bde8);color:white;font-weight:800;border-radius:8px;padding:12px 18px;border:0;cursor:pointer}
+.whatsapp{background:linear-gradient(100deg,#08ad38,#00d84b)}
+.hero{min-height:490px;padding:75px 6%;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:30px;background:radial-gradient(ellipse at 75% 45%,#07518c 0,#0a2443 32%,#06101f 72%);overflow:hidden}
+.eyebrow{color:var(--yellow);font-weight:900;letter-spacing:3px;text-transform:uppercase}
+.hero h1{font-size:clamp(48px,8vw,88px);line-height:1;color:white;margin:12px 0}
+.hero h1 span{color:var(--blue)}
+.hero h2{font-size:clamp(19px,3vw,29px);line-height:1.25}
+.hero p{color:var(--muted);max-width:650px;margin:16px 0 22px}
+.hero-art{min-height:290px;border:1px solid #1676b8;border-radius:24px;background:linear-gradient(145deg,#123a62,#071629);display:grid;place-items:center;box-shadow:0 0 55px #007fc944,inset 0 0 35px #00aaff22;position:relative}
+.chip{width:min(75%,310px);aspect-ratio:1.15;border:3px solid var(--cyan);border-radius:25px;display:grid;place-items:center;text-align:center;background:linear-gradient(145deg,#0c2746,#020b18);box-shadow:0 0 35px #00cfff66;transform:rotate(-7deg)}
+.chip strong{font-size:38px;color:var(--blue);letter-spacing:3px}
+.chip small{color:#d7f7ff;font-weight:800;letter-spacing:2px}
+.chip:before,.chip:after{content:"";position:absolute;inset:-15px;border:2px dashed #00bfff66;border-radius:30px}
+.chip:after{inset:-30px;border-color:#168cff44}
+.hero-points{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.pill{background:#0e2b49;border:1px solid #17618c;padding:7px 12px;border-radius:30px;font-size:13px;color:#e4f8ff}
+section{padding:70px 6%}
+.section-head{text-align:center;margin:0 auto 35px;max-width:760px}
+.section-head .eyebrow{font-size:12px}
+.section-head h2{font-size:clamp(28px,4vw,40px);margin:5px 0;color:var(--blue)}
+.section-head p{color:var(--muted)}
+.services{background:#08172a}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.card{background:linear-gradient(145deg,#102642,#0a192d);border:1px solid #1a4569;border-radius:15px;padding:23px;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:var(--cyan);box-shadow:0 10px 30px #001a33}
+.card .ico{font-size:30px;margin-bottom:8px}
+.card h3{color:#eaf8ff;margin-bottom:8px;font-size:18px}
+.card p,.muted{color:var(--muted);font-size:14px}
+.about-wrap{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.about-box{padding:28px;border-radius:18px;background:linear-gradient(140deg,#12365a,#0a192d);border:1px solid #1b527d}
+.about-box h2{color:var(--blue);font-size:32px;margin-bottom:12px}
+.ticklist{list-style:none;margin-top:15px}
+.ticklist li{margin:9px 0;color:#e3f3ff}
+.ticklist li:before{content:"✓";color:var(--green);font-weight:900;margin-right:10px}
+.training{background:linear-gradient(180deg,#09182b,#06101f)}
+.course{border-top:3px solid var(--yellow)}
+.course .level{color:var(--yellow);font-size:12px;font-weight:900;letter-spacing:1px}
+.course ul{padding-left:18px;margin:12px 0;color:var(--muted);font-size:14px}
+.band{background:linear-gradient(100deg,#075ca0,#08294b);text-align:center;padding:42px 6%}
+.band h2{font-size:clamp(25px,4vw,38px)}
+.band p{color:#d8efff;margin:8px 0 18px}
+.forms{background:#08172a}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.formbox{background:#10233c;border:1px solid #1c4a70;border-radius:16px;padding:25px}
+.formbox h3{font-size:22px;color:var(--yellow);margin-bottom:5px}
+input,select,textarea{width:100%;padding:13px;margin:8px 0;background:#071326;border:1px solid #34516f;border-radius:8px;color:white;font:inherit}
+input::placeholder,textarea::placeholder{color:#91a9c3}
+textarea{min-height:90px;resize:vertical}
+.formbox button{width:100%;margin-top:8px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.contact-card{background:#10233c;border:1px solid #1c4a70;border-radius:16px;padding:25px}
+.contact-card p{margin:12px 0;color:#d8e9fa}
+.mapframe{width:100%;height:280px;border:0;border-radius:12px;margin-top:12px}
+.faq details{background:#10233c;border:1px solid #1c4a70;border-radius:10px;padding:16px;margin:10px 0}
+.faq summary{cursor:pointer;font-weight:800;color:var(--blue)}
+.faq details p{color:var(--muted);padding-top:10px}
+footer{background:#020813;padding:35px 6%;text-align:center;border-top:1px solid #174c76}
+footer .brand{margin-bottom:12px}
+footer p{color:var(--muted);font-size:13px;margin:5px}
+footer .links{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:15px}
+footer .links a{color:#d9ecff;font-size:13px}
+.float-wa{position:fixed;right:18px;bottom:18px;z-index:30;border-radius:50px;padding:14px 18px;background:#0abd45;color:white;font-weight:900;box-shadow:0 5px 25px #0008}
+@media(max-width:950px){.grid{grid-template-columns:repeat(2,1fr)}nav{gap:11px}.hero{grid-template-columns:1fr}.hero-art{min-height:230px}}
+@media(max-width:650px){.topbar{font-size:11px}header{position:relative;flex-direction:column}.brand{font-size:27px}nav{justify-content:center}nav a{font-size:12px}.navcta{display:none}.hero{padding:60px 6%}.grid,.about-wrap,.form-grid,.contact-grid{grid-template-columns:1fr}section{padding:55px 5%}.card{padding:20px}.float-wa{right:12px;bottom:12px}}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div><span>☎ +91 7077071435</span><span>✉ mobz.repair@gmail.com</span><span>📍 Room No. 18, Bharatia Tower, Badambadi, Cuttack</span></div>
+  <div>Mobile Repair • Training • Technical Solutions</div>
+</div>
+<header>
+  <a class="brand" href="#home">MOB-Z<small>Mobile Repair & Training Institute</small></a>
+  <nav>
+    <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a>
+    <a href="#training">Training</a><a href="#admission">Admission</a><a href="#booking">Booking</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="navcta whatsapp" href="https://wa.me/917077071435" target="_blank" rel="noopener">WhatsApp Us</a>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div>
+    <div class="eyebrow">Repair • Learn • Grow</div>
+    <h1>MOB-<span>Z</span></h1>
+    <h2>ADVANCED MOBILE REPAIRING</h2>
+    <p>Professional mobile hardware and software solutions, motherboard-level diagnosis, programming support and practical mobile repairing training.</p>
+    <div class="hero-points">
+      <span class="pill">✓ CPU Reballing</span><span class="pill">✓ eMMC / UFS</span>
+      <span class="pill">✓ Hardware & Software</span><span class="pill">✓ Technical Training</span>
+    </div>
+    <a class="btn" href="#booking">Book a Repair</a>
+    <a class="btn whatsapp" href="#admission">Join Training</a>
+  </div>
+  <div class="hero-art"><div class="chip"><div><strong>MOB-Z</strong><br><small>ADVANCED TECH LAB</small><br><span style="font-size:45px">⚙</span></div></div></div>
+</section>
+
+<section class="services" id="services">
+  <div class="section-head"><div class="eyebrow">What we do</div><h2>OUR REPAIR SERVICES</h2><p>Professional mobile repair and diagnosis services. Final repair feasibility is confirmed after device inspection.</p></div>
+  <div class="grid">
+    <article class="card"><div class="ico">▦</div><h3>CPU Reballing</h3><p>Board-level CPU diagnosis and rework services.</p></article>
+    <article class="card"><div class="ico">▤</div><h3>eMMC Programming</h3><p>Supported storage programming and related troubleshooting.</p></article>
+    <article class="card"><div class="ico">▣</div><h3>UFS Programming</h3><p>UFS-related diagnosis and supported programming solutions.</p></article>
+    <article class="card"><div class="ico">⌕</div><h3>Fault Finding</h3><p>Hardware diagnosis and motherboard-level troubleshooting.</p></article>
+    <article class="card"><div class="ico">⌘</div><h3>Mobile Software</h3><p>Software troubleshooting and supported service solutions.</p></article>
+    <article class="card"><div class="ico">⚡</div><h3>Charging & Power</h3><p>Charging, power and boot-related fault diagnosis.</p></article>
+    <article class="card"><div class="ico">⚒</div><h3>Assembly & Disassembly</h3><p>Careful device opening, component replacement and assembly.</p></article>
+    <article class="card"><div class="ico">▱</div><h3>Hardware Repair</h3><p>Component-level inspection and repair where feasible.</p></article>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about-wrap">
+    <div class="about-box"><div class="eyebrow">Who we are</div><h2>ABOUT MOB-Z</h2>
+      <p class="muted">MOB-Z is a mobile repairing service and technical training destination in Badambadi, Cuttack. We focus on professional diagnosis, advanced repair knowledge and practical skill development.</p>
+      <ul class="ticklist"><li>Repair-focused technical approach</li><li>Hardware and software learning</li><li>Beginner-to-advanced course enquiries</li><li>Direct customer and student support</li></ul>
+    </div>
+    <div class="about-box"><div class="eyebrow">Our commitment</div><h2>REPAIR. LEARN. GROW.</h2>
+      <p class="muted">Our goal is to help customers understand their repair options and help learners build technical knowledge through structured, hands-on learning opportunities. Course availability, duration and fees are shared directly during enquiry.</p>
+    </div>
+  </div>
+</section>
+
+<section class="training" id="training">
+  <div class="section-head"><div class="eyebrow">Build your skills</div><h2>MOBILE REPAIRING TRAINING</h2><p>Training enquiries for learners interested in mobile hardware, software and advanced repair concepts.</p></div>
+  <div class="grid">
+    <article class="card course"><div class="level">LEVEL 01</div><h3>Basic Mobile Repairing</h3><p>Build a foundation in mobile repair.</p><ul><li>Mobile parts introduction</li><li>Tools and equipment awareness</li><li>Basic electronics concepts</li><li>Multimeter fundamentals</li></ul></article>
+    <article class="card course"><div class="level">LEVEL 02</div><h3>Advanced Hardware</h3><p>Learn structured hardware diagnosis.</p><ul><li>Motherboard components</li><li>Circuit and signal concepts</li><li>Fault-finding methods</li><li>Component-level repair concepts</li></ul></article>
+    <article class="card course"><div class="level">LEVEL 03</div><h3>Chip-Level Training</h3><p>Explore advanced board-level techniques.</p><ul><li>CPU and IC fundamentals</li><li>Reballing theory and practice</li><li>Board-level troubleshooting</li><li>Workshop safety and handling</li></ul></article>
+    <article class="card course"><div class="level">LEVEL 04</div><h3>Software & Programming</h3><p>Understand supported mobile software services.</p><ul><li>Software concepts</li><li>eMMC and UFS fundamentals</li><li>Programming tool awareness</li><li>Responsible service practices</li></ul></article>
+  </div>
+</section>
+
+<div class="band">
+  <h2>START YOUR MOBILE REPAIRING JOURNEY</h2>
+  <p>Ask about course content, practical sessions, duration and current admission availability.</p>
+  <a class="btn" href="#admission">Enquire for Admission</a>
+</div>
+
+<section class="forms" id="admission">
+  <div class="section-head"><div class="eyebrow">Student enquiry</div><h2>TRAINING ADMISSION</h2><p>Submit your details. Your enquiry will open in WhatsApp for sending to MOB-Z.</p></div>
+  <div class="formbox" style="max-width:720px;margin:auto">
+    <h3>Apply / Enquire Now</h3>
+    <form onsubmit="sendWhatsApp(event,'Training Admission Enquiry')">
+      <input name="name" placeholder="Student full name" required>
+      <input name="phone" type="tel" placeholder="Your mobile number" required>
+      <select name="course" required><option value="">Select course</option><option>Basic Mobile Repairing</option><option>Advanced Hardware</option><option>Chip-Level Training</option><option>Software & Programming</option><option>Complete Mobile Repairing</option></select>
+      <textarea name="message" placeholder="Your question / previous experience"></textarea>
+      <button class="btn" type="submit">Send Admission Enquiry on WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section class="forms" id="booking">
+  <div class="section-head"><div class="eyebrow">Customer support</div><h2>ONLINE REPAIR ENQUIRY</h2><p>Tell us about your device and the issue. This is an enquiry, not a confirmed booking.</p></div>
+  <div class="formbox" style="max-width:720px;margin:auto">
+    <h3>Book a Repair Enquiry</h3>
+    <form onsubmit="sendWhatsApp(event,'Repair Enquiry')">
+      <input name="name" placeholder="Customer name" required>
+      <input name="phone" type="tel" placeholder="Contact number" required>
+      <input name="model" placeholder="Mobile brand and model" required>
+      <select name="problem" required><option value="">Select problem</option><option>Dead / No Power</option><option>Charging Problem</option><option>Display Problem</option><option>Network Problem</option><option>Software Problem</option><option>Motherboard Problem</option><option>Other</option></select>
+      <textarea name="message" placeholder="Describe the issue"></textarea>
+      <button class="btn" type="submit">Send Repair Enquiry on WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="section-head"><div class="eyebrow">Need to know</div><h2>FREQUENTLY ASKED QUESTIONS</h2></div>
+  <details><summary>Where is MOB-Z located?</summary><p>Room No. 18, Bharatia Tower, Badambadi, Cuttack, Odisha.</p></details>
+  <details><summary>Can beginners enquire about training?</summary><p>Yes. Contact MOB-Z to ask about beginner-level course availability and prerequisites.</p></details>
+  <details><summary>How do I book a repair?</summary><p>Fill in the repair enquiry form above. It opens WhatsApp with your details for you to send.</p></details>
+  <details><summary>How can I know course fees and duration?</summary><p>Send an admission enquiry or call MOB-Z for the latest course details. Fees and duration are not published here.</p></details>
+</section>
+
+<section id="contact">
+  <div class="section-head"><div class="eyebrow">Get in touch</div><h2>CONTACT MOB-Z</h2><p>For repair enquiries, training information and customer support.</p></div>
+  <div class="contact-grid">
+    <div class="contact-card">
+      <h3 style="color:var(--yellow)">MOB-Z — Mobile Repair & Training Institute</h3>
+      <p>☎ <strong>+91 7077071435</strong></p>
+      <p>✉ mobz.repair@gmail.com</p>
+      <p>📍 Room No. 18, Bharatia Tower, Badambadi, Cuttack, Odisha, India</p>
+      <a class="btn" href="tel:+917077071435">Call Now</a>
+      <a class="btn whatsapp" href="https://wa.me/917077071435" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <div class="contact-card">
+      <h3 style="color:var(--yellow)">Find Our Location</h3>
+      <iframe class="mapframe" loading="lazy" src="https://www.google.com/maps?q=Bharatia%20Tower%20Badambadi%20Cuttack&output=embed" title="Map to Bharatia Tower, Badambadi, Cuttack"></iframe>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Bharatia+Tower+Badambadi+Cuttack">Open Google Maps</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="brand">MOB-Z<small>Mobile Repair & Training Institute</small></div>
+  <p>Advanced Mobile Repairing • Hardware • Software • Technical Training</p>
+  <div class="links"><a href="#home">Home</a><a href="#services">Services</a><a href="#training">Training</a><a href="#admission">Admission</a><a href="#booking">Booking</a><a href="#contact">Contact</a></div>
+  <p>Room No. 18, Bharatia Tower, Badambadi, Cuttack, Odisha</p>
+  <p>Call / WhatsApp: +91 7077071435</p>
+  <p>© 2026 MOB-Z. All Rights Reserved.</p>
+</footer>
+<a class="float-wa" href="https://wa.me/917077071435" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+function sendWhatsApp(event, title){
+  event.preventDefault();
+  const form=event.target;
+  const data=new FormData(form);
+  let message="MOB-Z — "+title+"\n\n";
+  for(const [key,value] of data.entries()){
+    if(value) message += key.charAt(0).toUpperCase()+key.slice(1)+": "+value+"\n";
+  }
+  message += "\nPlease contact me regarding this enquiry.";
+  const url="https://wa.me/917077071435?text="+encodeURIComponent(message);
+  window.open(url,"_blank","noopener");
+}
+</script>
+</body>
+</html>
